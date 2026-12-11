@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-stoichiometry-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stoichiometry: formula masses, moles, limiting reagent, percentage yield, solution concentration and gas volumes, by Amer Karim",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
